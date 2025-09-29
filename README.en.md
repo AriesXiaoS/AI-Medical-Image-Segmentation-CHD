@@ -55,16 +55,18 @@ Recommended minimum: RTX 5060 8G
 - The installation provides a 14-day trial period by default. For academic use, you can contact us for free activation and extended authorization.
 
 ## Software Download
-### Latest Version v0.0.10
+### Latest Version v0.0.11
 #### Windows Version
 Supported systems: Windows 10 / 11 (64-bit)
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Installer     | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/f9cee9eac00504fb24a5c161e57021e9) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/13Afz7Ao6V3-DvpCWCo7PjQ) | **sjtu** | `078868be6dd58967e050dbbb3f6e6846` |
-| Portable Version   | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/3b5148c21cfaff3e017410373091265b)  | **sjtu** | `510a8a1a56fe95adc37f333e40f04d87` |
+| Installer     | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/6543d188cfa35634b5facf228e230666) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/118DXTnqGv-u1cwnA_tjGxw) | **sjtu** | `8b9a69f51fd6d03af73c983aa5eea1be` |
+| Portable Version   | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/957fcbb7682de0f0b8b9cde71838de78)  | **sjtu** | `8d327f6dc35cf2876db18652fa1076b9` |
 
+[Release History](release_history.md)
 
 #### ✅ Verification Instructions
+When software installation fails, please verify the integrity of the downloaded file first.
 1. **Windows System** (no additional tools required):  
    - Open "Command Prompt" or "PowerShell";  
    - Enter the command: `certutil -hashfile "your_file_name" MD5` (replace with the actual file name, add the full path if the file is not in the current directory);  

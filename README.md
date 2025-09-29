@@ -55,16 +55,18 @@
 - 安装后默认提供14天的试用期，若为学术用途，可联系我们免费激活延长授权。
 
 ## 软件下载
-### 最新版本 v0.0.10
+### 最新版本 v0.0.11
 #### Windows 版本
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包     | [交大云盘](https://pan.sjtu.edu.cn/web/share/f9cee9eac00504fb24a5c161e57021e9) ｜ [百度网盘](https://pan.baidu.com/s/13Afz7Ao6V3-DvpCWCo7PjQ) | **sjtu** | `078868be6dd58967e050dbbb3f6e6846` |
-| 免安装版   | [交大云盘](https://pan.sjtu.edu.cn/web/share/3b5148c21cfaff3e017410373091265b)  | **sjtu** | `510a8a1a56fe95adc37f333e40f04d87` |
+| 安装包  | [交大云盘](https://pan.sjtu.edu.cn/web/share/6543d188cfa35634b5facf228e230666) ｜ [百度网盘](https://pan.baidu.com/s/118DXTnqGv-u1cwnA_tjGxw) | **sjtu** | `8b9a69f51fd6d03af73c983aa5eea1be` |
+| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/957fcbb7682de0f0b8b9cde71838de78) | **sjtu** | `8d327f6dc35cf2876db18652fa1076b9` |
 
 
-#### ✅ 校验说明
+[历史发布](release_history.md)
+
+#### ✅ 校验说明 
 当软件安装失败时，请先校验下载的文件完整性
 1. **Windows 系统**（无需安装额外工具）：  
    - 打开「命令提示符」或「PowerShell」；  
