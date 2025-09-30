@@ -14,7 +14,7 @@
 ### 系统配置要求
 | 系统  | 软件运行 | AI推理 |
 | ------- | ------- |  ------- |
-| Win10 / Win11 | 内存8GB以上 | 建议独立NVIDIA显卡 |
+| Win10 / Win11 | 内存8GB以上(建议16GB) | 建议独立NVIDIA显卡 |
 | Mac | 暂不支持 | 暂不支持 |
 | Linux | 暂不支持 | 暂不支持 |
 
@@ -60,7 +60,7 @@
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包  | [交大云盘](https://pan.sjtu.edu.cn/web/share/6543d188cfa35634b5facf228e230666) ｜ [百度网盘](https://pan.baidu.com/s/118DXTnqGv-u1cwnA_tjGxw) | **sjtu** | `8b9a69f51fd6d03af73c983aa5eea1be` |
+| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/6543d188cfa35634b5facf228e230666) ｜ [百度网盘](https://pan.baidu.com/s/118DXTnqGv-u1cwnA_tjGxw) | **sjtu** | `8b9a69f51fd6d03af73c983aa5eea1be` |
 | 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/957fcbb7682de0f0b8b9cde71838de78) | **sjtu** | `8d327f6dc35cf2876db18652fa1076b9` |
 
 
@@ -76,6 +76,19 @@
    - 打开「终端」；  
    - 输入命令：`md5 /文件路径/文件名`；  
    - 示例：`md5 ~/Downloads/software-installer.dmg`。
+
+
+## 软件激活
+- 学术用途：请联系我们获取免费激活码。
+### 激活说明
+- 在软件有效期内，进入 【设置】-【通用】-【授权申请】
+- 在软件过期页面，点击 【Apply for License】
+### 激活方式：  
+1. 用户本地生成请求码，然后发送给我们
+2. 我们生成激活码并发送给用户
+3. 用户需要在7天内填入激活码进行激活  
+
+<img src="images/auth.png" alt="图片描述" width="300" height="150">
 
 ## 联系我们
 - 邮箱: cqsunxiao@sjtu.edu.cn

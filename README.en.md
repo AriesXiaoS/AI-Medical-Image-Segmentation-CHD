@@ -14,7 +14,7 @@
 ### System Requirements
 | System  | Software Operation | AI Inference |
 | ------- | ------- |  ------- |
-| Win10 / Win11 | 8GB RAM or more | NVIDIA GPU recommended |
+| Win10 / Win11 | 8GB RAM or more (suggest 16GB) | NVIDIA GPU recommended |
 | Mac | Not supported | Not supported |
 | Linux | Not supported | Not supported |
 
@@ -60,7 +60,7 @@ Recommended minimum: RTX 5060 8G
 Supported systems: Windows 10 / 11 (64-bit)
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Installer     | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/6543d188cfa35634b5facf228e230666) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/118DXTnqGv-u1cwnA_tjGxw) | **sjtu** | `8b9a69f51fd6d03af73c983aa5eea1be` |
+| Installer (recommended)     | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/6543d188cfa35634b5facf228e230666) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/118DXTnqGv-u1cwnA_tjGxw) | **sjtu** | `8b9a69f51fd6d03af73c983aa5eea1be` |
 | Portable Version   | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/957fcbb7682de0f0b8b9cde71838de78)  | **sjtu** | `8d327f6dc35cf2876db18652fa1076b9` |
 
 [Release History](release_history.md)
@@ -76,6 +76,19 @@ When software installation fails, please verify the integrity of the downloaded 
    - Open "Terminal";  
    - Enter the command: `md5 /file_path/file_name`;  
    - Example: `md5 ~/Downloads/software-installer.dmg`.
+
+## Software Activation
+- Academic Use: Please contact us to get a free activation code.
+
+### Activation Instructions
+- Within the software's valid period, go to 【Settings】-【General】-【License Request】
+- On the expiration page, click 【Apply for License】
+### Activation Methods:  
+1. User locally generates a request code, then sends it to us
+2. We generate an activation key and send it to the user
+3. The user needs to enter the activation code within 7 days to activate
+
+<img src="images/auth.png" alt="图片描述" width="300" height="150">
 
 ## Contact Us
 - Email: cqsunxiao@sjtu.edu.cn
