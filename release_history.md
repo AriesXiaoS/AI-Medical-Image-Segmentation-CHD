@@ -1,5 +1,19 @@
 ﻿
 
+## v0.1.0
+
+- 新增功能
+    - 标签修改模块: 自动填充(基于测地距离)
+    - 标签修改模块: 各高级模块的使用帮助
+
+#### Windows 版本
+支持系统：Windows 10 / 11（64位）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/de553cd2db679a4d1201bcf39a28c288) ｜ [百度网盘](https://pan.baidu.com/s/1W4Tfb4Q68HF_AX43_9Cgww) | **sjtu** | `6fea681461ae528c57a597f9f337eec5` |
+| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/21e0d51a65b961885f6fc8776750264d) | **sjtu** | `14df0a0c0d64e953adf991d1a32ccb4c` |
+
+
 ## v0.0.11
 - 新增功能
     - 标签修改模块: 点击选取标签连通域修改
