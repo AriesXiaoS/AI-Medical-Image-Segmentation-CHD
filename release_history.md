@@ -1,4 +1,18 @@
 ﻿
+## v0.1.1
+
+- 模块更新
+    - TAPVC模块：新增面积周长计算，新增数据导出功能
+    - 主三维视窗：新增截图功能
+
+#### Windows 版本
+支持系统：Windows 10 / 11（64位）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/8711e8bffec71b16a38157f31a0c7091) ｜ [百度网盘](https://pan.baidu.com/s/1r8kB0OSy7mXAcv-no7p8Dw) | **sjtu** | `dd300ae960b2b77ca81287364acceb89` |
+| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/148130d4a305e424e54c831b8cc63290) | **sjtu** | `516fd97e5f31a5881257191cf24df082` |
+
+
 
 ## v0.1.0
 
