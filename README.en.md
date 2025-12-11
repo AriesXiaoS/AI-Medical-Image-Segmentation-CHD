@@ -60,8 +60,8 @@ Recommended minimum: RTX 5060 8G
 Supported systems: Windows 10 / 11 (64-bit)
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Installer (recommended)     | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/8711e8bffec71b16a38157f31a0c7091) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/1r8kB0OSy7mXAcv-no7p8Dw) | **sjtu** | `dd300ae960b2b77ca81287364acceb89` |
-| Portable Version   | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/148130d4a305e424e54c831b8cc63290)  | **sjtu** | `516fd97e5f31a5881257191cf24df082` |
+| Installer (recommended)     | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/93115abaabad7411528722c511ac6e10) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/1zO42uE8_mx42xDP88hfNsA) | **sjtu** | `63bfe2dc5f2e80aa20d7547439dede4a` |
+| Portable Version   | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/3f57a340d328db5f18c837e70fbd5efa)  | **sjtu** | `5a4da6d0a3d05ac5b8723b030a94e3a6` |
 
 [Release History](release_history.md)
 

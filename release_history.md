@@ -1,4 +1,17 @@
 ﻿
+## v0.1.2
+
+- 模块更新
+    - 血管半径分析计算模块
+
+#### Windows 版本
+支持系统：Windows 10 / 11（64位）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/93115abaabad7411528722c511ac6e10) ｜ [百度网盘](https://pan.baidu.com/s/1zO42uE8_mx42xDP88hfNsA) | **sjtu** | `63bfe2dc5f2e80aa20d7547439dede4a` |
+| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/3f57a340d328db5f18c837e70fbd5efa) | **sjtu** | `5a4da6d0a3d05ac5b8723b030a94e3a6` |
+
+
 ## v0.1.1
 
 - 模块更新
