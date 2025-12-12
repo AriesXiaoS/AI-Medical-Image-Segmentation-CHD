@@ -55,13 +55,13 @@ Recommended minimum: RTX 5060 8G
 - The installation provides a 14-day trial period by default. For academic use, you can contact us for free activation and extended authorization.
 
 ## Software Download
-### Latest Version v0.1.1
+### Latest Version v0.1.3
 #### Windows Version
 Supported systems: Windows 10 / 11 (64-bit)
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Installer (recommended)     | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/93115abaabad7411528722c511ac6e10) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/1zO42uE8_mx42xDP88hfNsA) | **sjtu** | `63bfe2dc5f2e80aa20d7547439dede4a` |
-| Portable Version   | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/3f57a340d328db5f18c837e70fbd5efa)  | **sjtu** | `5a4da6d0a3d05ac5b8723b030a94e3a6` |
+| Installer (recommended)     | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/83b2ef19db44e852a7665fb23ebfef3d) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/1PXQEvCYoM_Nvk3hzJEe2hg) | **sjtu** | `5cb5418cd2b2ae19b1d7498bd52abf90` |
+| Portable Version   | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/237224cca4d1d0d3a70cb44339e3e669)  | **sjtu** | `a983e609606ffc0323f91688cc0e4410` |
 
 [Release History](release_history.md)
 
