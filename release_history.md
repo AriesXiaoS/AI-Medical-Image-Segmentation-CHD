@@ -1,4 +1,17 @@
 ﻿
+## v0.1.4
+
+- 模块更新
+    - 新增TAPVC-PPVO风险分层模型
+
+#### Windows 版本
+支持系统：Windows 10 / 11（64位）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/58c008a3ab02bef988cda2945e8ec041) ｜ [百度网盘](https://pan.baidu.com/s/1JFmi3khKxTC8xjntHPSD2w) | **sjtu** | `1eb5dd2aa35560945440861c9ccbb144` |
+| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/1b174f64e8ed2b832fb7358aae11e1af) | **sjtu** | `6cc7becc95981d80326014d42b8b8d9c` |
+
+
 ## v0.1.3
 
 - 模块更新

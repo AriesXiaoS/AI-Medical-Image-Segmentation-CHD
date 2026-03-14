@@ -55,13 +55,13 @@
 - 安装后默认提供14天的试用期，若为学术用途，可联系我们免费激活延长授权。
 
 ## 软件下载
-### 最新版本 v0.1.3
+### 最新版本 v0.1.4
 #### Windows 版本
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/83b2ef19db44e852a7665fb23ebfef3d) ｜ [百度网盘](https://pan.baidu.com/s/1PXQEvCYoM_Nvk3hzJEe2hg) | **sjtu** | `5cb5418cd2b2ae19b1d7498bd52abf90` |
-| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/237224cca4d1d0d3a70cb44339e3e669) | **sjtu** | `a983e609606ffc0323f91688cc0e4410` |
+| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/58c008a3ab02bef988cda2945e8ec041) ｜ [百度网盘](https://pan.baidu.com/s/1JFmi3khKxTC8xjntHPSD2w) | **sjtu** | `1eb5dd2aa35560945440861c9ccbb144` |
+| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/1b174f64e8ed2b832fb7358aae11e1af) | **sjtu** | `6cc7becc95981d80326014d42b8b8d9c` |
 
 
 [历史发布](release_history.md)
