@@ -1,4 +1,21 @@
 ﻿
+## v0.2.0
+
+- 新增功能
+    - 加入主动脉补片设计模块
+- 体验优化
+    - 优化一些动画效果
+- 平台支持
+    - 全面支持mac版本
+
+#### Windows 版本
+支持系统：Windows 10 / 11（64位）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/7b6314317a00551a69af7787e43f5930) ｜ [百度网盘](https://pan.baidu.com/s/16baRoilAzd9oZNhSGM5S5A) | **sjtu** | `7f6dceb9b7b6899cceaaebfb452682c9` |
+| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/bff8904826da6e99e30246e0bc76e5ca) | **sjtu** | `2df362414f2d56315add51cea33c45a6` |
+
+
 ## v0.1.4
 
 - 模块更新
@@ -110,4 +127,3 @@
 | --- | --- | --- | --- |
 | 安装包     | [交大云盘](https://pan.sjtu.edu.cn/web/share/f9cee9eac00504fb24a5c161e57021e9) ｜ [百度网盘](https://pan.baidu.com/s/13Afz7Ao6V3-DvpCWCo7PjQ) | **sjtu** | `078868be6dd58967e050dbbb3f6e6846` |
 | 免安装版   | [交大云盘](https://pan.sjtu.edu.cn/web/share/3b5148c21cfaff3e017410373091265b)  | **sjtu** | `510a8a1a56fe95adc37f333e40f04d87` |
-

@@ -15,8 +15,7 @@
 | System  | Software Operation | AI Inference |
 | ------- | ------- |  ------- |
 | Win10 / Win11 | 8GB RAM or more (suggest 16GB) | NVIDIA GPU recommended |
-| Mac | Not supported | Not supported |
-| Linux | Not supported | Not supported |
+| Mac | Coming soon | Coming soon |
 
 ### NVIDIA Graphics Card Requirements
 Minimum tested: GTX 1060 6G (barely functional),  
@@ -55,13 +54,13 @@ Recommended minimum: RTX 5060 8G
 - The installation provides a 14-day trial period by default. For academic use, you can contact us for free activation and extended authorization.
 
 ## Software Download
-### Latest Version v0.1.4
+### Latest Version v0.2.0
 #### Windows Version
 Supported systems: Windows 10 / 11 (64-bit)
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Installer (recommended)     | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/58c008a3ab02bef988cda2945e8ec041) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/1JFmi3khKxTC8xjntHPSD2w) | **sjtu** | `1eb5dd2aa35560945440861c9ccbb144` |
-| Portable Version   | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/1b174f64e8ed2b832fb7358aae11e1af)  | **sjtu** | `6cc7becc95981d80326014d42b8b8d9c` |
+| Installer (recommended)     | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/7b6314317a00551a69af7787e43f5930) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/16baRoilAzd9oZNhSGM5S5A) | **sjtu** | `7f6dceb9b7b6899cceaaebfb452682c9` |
+| Portable Version   | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/bff8904826da6e99e30246e0bc76e5ca)  | **sjtu** | `2df362414f2d56315add51cea33c45a6` |
 
 [Release History](release_history.md)
 
