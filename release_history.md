@@ -1,4 +1,25 @@
 ﻿
+## v0.2.1
+
+- 平台支持
+    - 完全支持 macOS 版本
+    - macOS 版本最低支持 macOS 14.0（Apple Silicon）
+    - 当前 macOS dmg 为 ad-hoc 签名（无证书签名），首次运行会被系统拦截，需在「系统设置 -> 隐私与安全性 -> 安全性」中手动放行
+
+#### Windows 版本
+支持系统：Windows 10 / 11（64位）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 标准版 (win64-cuda)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/a764db2a090ab21732ec1f2052f51fa5) ｜ [百度网盘](https://pan.baidu.com/s/1s24IPDPu9ihSValoPBZzQA) | **sjtu** | `0376932abd75c18974ad35eeab295efa` |
+| 免安装版 (win64-cuda_Portable) | [交大云盘](https://pan.sjtu.edu.cn/web/share/66b1642dc1d8cb92c9d996e0f6380315) | **sjtu** | `f477d1b5bcd38c4cc844529174c1062c` |
+
+#### macOS 版本
+支持系统：最低 macOS 14.0（Apple Silicon）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 安装包 (arm64.dmg) | [交大云盘](https://pan.sjtu.edu.cn/web/share/7a24dffc62b4a649e7acc96807e0db2d) ｜ [百度网盘](https://pan.baidu.com/s/1S6wFEntl80O1Hoz0XbZGew) | **sjtu** | `4db0cf5d6734dfbbef40ee62e519c4c6` |
+
+
 ## v0.2.0
 
 - 新增功能

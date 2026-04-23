@@ -15,7 +15,7 @@
 | System  | Software Operation | AI Inference |
 | ------- | ------- |  ------- |
 | Win10 / Win11 | 8GB RAM or more (suggest 16GB) | NVIDIA GPU recommended |
-| Mac | Coming soon | Coming soon |
+| macOS (Apple Silicon) | Minimum macOS 14.0 | Supported |
 
 ### NVIDIA Graphics Card Requirements
 Minimum tested: GTX 1060 6G (barely functional),  
@@ -43,6 +43,8 @@ Recommended minimum: RTX 5060 8G
 | RTX 5060 | 30s | 16.7x | Entry-level graphics card |
 | CPU: 9800X3D | 62s | 34.4x | Mid-to-high-end CPU |
 | CPU: 5600X | 142s | 78.9x | Low-end CPU (average level in general units) |
+| MacBook Air M2 (8+10) | 149s | 82.8x | 苹果M芯片 |
+| Mac mini M4 (10+10) | 70s | 38.9x | 苹果M芯片 |
 
 <small>Note: CPU computation time is also affected by memory performance and is for reference only</small>
 
@@ -54,13 +56,21 @@ Recommended minimum: RTX 5060 8G
 - The installation provides a 14-day trial period by default. For academic use, you can contact us for free activation and extended authorization.
 
 ## Software Download
-### Latest Version v0.2.0
+### Latest Version v0.2.1
 #### Windows Version
 Supported systems: Windows 10 / 11 (64-bit)
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Installer (recommended)     | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/7b6314317a00551a69af7787e43f5930) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/16baRoilAzd9oZNhSGM5S5A) | **sjtu** | `7f6dceb9b7b6899cceaaebfb452682c9` |
-| Portable Version   | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/bff8904826da6e99e30246e0bc76e5ca)  | **sjtu** | `2df362414f2d56315add51cea33c45a6` |
+| Standard Package (win64-cuda) | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/a764db2a090ab21732ec1f2052f51fa5) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/1s24IPDPu9ihSValoPBZzQA) | **sjtu** | `0376932abd75c18974ad35eeab295efa` |
+| Portable Version (win64-cuda_Portable) | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/66b1642dc1d8cb92c9d996e0f6380315) | **sjtu** | `f477d1b5bcd38c4cc844529174c1062c` |
+
+#### macOS Version
+Supported systems: minimum macOS 14.0 (Apple Silicon)
+| Version Type | Download Link | Extraction Code | MD5 Checksum |
+| --- | --- | --- | --- |
+| Installer (arm64.dmg) | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/7a24dffc62b4a649e7acc96807e0db2d) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/1S6wFEntl80O1Hoz0XbZGew) | **sjtu** | `4db0cf5d6734dfbbef40ee62e519c4c6` |
+
+> Note: The current macOS dmg uses ad-hoc signing (no certificate signature). First launch will be blocked by the system, and you need to manually allow it in "System Settings -> Privacy & Security -> Security".
 
 [Release History](release_history.md)
 

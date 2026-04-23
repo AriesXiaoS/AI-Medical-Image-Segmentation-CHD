@@ -15,7 +15,7 @@
 | 系统  | 软件运行 | AI推理 |
 | ------- | ------- |  ------- |
 | Win10 / Win11 | 内存8GB以上(建议16GB) | 建议独立NVIDIA显卡 |
-| Mac | 即将上线 | 即将上线 |
+| macOS (Apple Silicon) | 最低支持 macOS 14.0 | 支持 |
 
 ### NVIDIA显卡要求
 实测最低 GTX 1060 6G 勉强可以运行,  
@@ -43,6 +43,8 @@
 | RTX 5060 | 30s | 16.7x | 入门显卡 |
 | CPU: 9800X3D | 62s | 34.4x | 中高端CPU |
 | CPU: 5600X | 142s | 78.9x | 低端CPU（一般单位平均水平） |
+| MacBook Air M2 (8+10) | 149s | 82.8x | 苹果M芯片 |
+| Mac mini M4 (10+10) | 70s | 38.9x | 苹果M芯片 |
 
 <small>注：CPU计算时间还会受到内存性能影响，仅供参考</small>
 
@@ -54,13 +56,21 @@
 - 安装后默认提供14天的试用期，若为学术用途，可联系我们免费激活延长授权。
 
 ## 软件下载
-### 最新版本 v0.2.0
+### 最新版本 v0.2.1
 #### Windows 版本
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/7b6314317a00551a69af7787e43f5930) ｜ [百度网盘](https://pan.baidu.com/s/16baRoilAzd9oZNhSGM5S5A) | **sjtu** | `7f6dceb9b7b6899cceaaebfb452682c9` |
-| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/bff8904826da6e99e30246e0bc76e5ca) | **sjtu** | `2df362414f2d56315add51cea33c45a6` |
+| 标准版 (win64-cuda)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/a764db2a090ab21732ec1f2052f51fa5) ｜ [百度网盘](https://pan.baidu.com/s/1s24IPDPu9ihSValoPBZzQA) | **sjtu** | `0376932abd75c18974ad35eeab295efa` |
+| 免安装版 (win64-cuda_Portable) | [交大云盘](https://pan.sjtu.edu.cn/web/share/66b1642dc1d8cb92c9d996e0f6380315) | **sjtu** | `f477d1b5bcd38c4cc844529174c1062c` |
+
+#### macOS 版本
+支持系统：最低 macOS 14.0（Apple Silicon）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 安装包 (arm64.dmg) | [交大云盘](https://pan.sjtu.edu.cn/web/share/7a24dffc62b4a649e7acc96807e0db2d) ｜ [百度网盘](https://pan.baidu.com/s/1S6wFEntl80O1Hoz0XbZGew) | **sjtu** | `4db0cf5d6734dfbbef40ee62e519c4c6` |
+
+> 说明：当前 macOS dmg 为 ad-hoc 签名（无证书签名），首次运行会被系统拦截，需要在「系统设置 -> 隐私与安全性 -> 安全性」中手动放行。
 
 
 [历史发布](release_history.md)
