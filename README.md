@@ -53,25 +53,23 @@
 - 请双击.exe文件进行安装。
 - 建议优先安装在SSD上，以获得更好的性能。
 - 首次启动和推理可能需要较长时间，请耐心等待。
-- 安装后默认提供14天的试用期，若为学术用途，可联系我们免费激活延长授权。
 
 ## 软件下载
-### 最新版本 v0.2.1
+### 最新版本 v0.3.0
 #### Windows 版本
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 标准版 (win64-cuda)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/a764db2a090ab21732ec1f2052f51fa5) ｜ [百度网盘](https://pan.baidu.com/s/1s24IPDPu9ihSValoPBZzQA) | **sjtu** | `0376932abd75c18974ad35eeab295efa` |
-| 免安装版 (win64-cuda_Portable) | [交大云盘](https://pan.sjtu.edu.cn/web/share/66b1642dc1d8cb92c9d996e0f6380315) | **sjtu** | `f477d1b5bcd38c4cc844529174c1062c` |
+| 标准安装版 (win64-cuda) | [交大云盘](https://pan.sjtu.edu.cn/web/share/4c9eeea865f8c4c16fd513bff57eb581) ｜ [百度网盘](https://pan.baidu.com/s/1L1AY9VYsoy0hABp1atKniQ?pwd=sjtu) | **sjtu** | `bf110c7a06ae7d2add1f0a1c4b6765a7` |
+| 免安装版 (win64-cuda-Portable) | [交大云盘](https://pan.sjtu.edu.cn/web/share/503b2e53eb59dd133533f364948f16f4) | **sjtu** | `8afd6df58149a0bbf0e9e8dd87362490` |
 
 #### macOS 版本
 支持系统：最低 macOS 14.0（Apple Silicon）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (arm64.dmg) | [交大云盘](https://pan.sjtu.edu.cn/web/share/7a24dffc62b4a649e7acc96807e0db2d) ｜ [百度网盘](https://pan.baidu.com/s/1S6wFEntl80O1Hoz0XbZGew) | **sjtu** | `4db0cf5d6734dfbbef40ee62e519c4c6` |
+| 安装包 (macos-arm64.dmg) | [交大云盘](https://pan.sjtu.edu.cn/web/share/22692510f6ad1ba01e7452753d287def) ｜ [百度网盘](https://pan.baidu.com/s/1rzAZDytgL3iAqcfM3mkLrg?pwd=sjtu) | **sjtu** | `44756eb044727744f4bef0c855b44e58` |
 
-> 说明：当前 macOS dmg 为 ad-hoc 签名（无证书签名），首次运行会被系统拦截，需要在「系统设置 -> 隐私与安全性 -> 安全性」中手动放行。
-
+> 说明：当前 macOS DMG 为 ad-hoc 签名，首次运行需在「系统设置 -> 隐私与安全性」中手动放行。
 
 [历史发布](release_history.md)
 
@@ -87,17 +85,13 @@
    - 示例：`md5 ~/Downloads/software-installer.dmg`。
 
 
-## 软件激活
-- 学术用途：请联系我们获取免费激活码。
-### 激活说明
-- 在软件有效期内，进入 【设置】-【通用】-【授权申请】
-- 在软件过期页面，点击 【Apply for License】
-### 激活方式：  
-1. 用户本地生成请求码，然后发送给我们
-2. 我们生成激活码并发送给用户
-3. 用户需要在7天内填入激活码进行激活  
+## 许可证文件授权
+- **学术用途可免费申请授权。**
 
-<img src="images/auth.png" alt="图片描述" width="300" height="150">
+### 授权说明
+1. 打开软件后进入「设置 - 通用 - 授权申请」导出 `.aimsreq` 许可证申请文件；未授权页面可点击 `Apply for License`。
+2. 将 `.aimsreq` 文件发送至 cqsunxiao@sjtu.edu.cn，并说明学术用途。
+3. 收到 `.aimslic` 签名许可证后，请回到软件中导入文件完成机器绑定与授权。
 
 ## 联系我们
 - 邮箱: cqsunxiao@sjtu.edu.cn

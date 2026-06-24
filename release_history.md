@@ -1,4 +1,46 @@
-﻿
+## v0.3.0
+
+新增主动脉补片设计 V2，重构离线授权与模型加密授权。
+
+- 新功能
+    - 新增主动脉补片设计 V2，支持血管切除、导管定位、分支标记、血管拼接和 STL 导入。
+    - 新增自动血管拼接、基于半径的切除预览、三点立方体交互，以及开放曲面与拼接补片计算优化。
+    - 新增补片二维 PDF 导出、二维边界扩展、比例尺导出和平滑边界显示。
+    - 新增体积测量模块。
+    - 标签修改模块支持全部标签连通域提取。
+    - 优化 TOF-TPVR 平面列表计算、页面展示和结果处理。
+- 授权与模型安全
+    - 重构离线授权流程，支持许可证申请文件、签名许可证、分支公钥、机器绑定和按功能模块授权。
+    - 授权器新增功能选择、按申请默认选择授权模块、授权记录、私钥管理和模型密钥管理。
+    - 发布模型切换为加密 .encmodel 格式。
+    - 新增 nnUNetv2 加密模型构建工具、发布模型清单和按授权功能筛选模型的打包流程。
+- 体验改进
+    - 优化双阶段启动页和授权启动流程。
+    - 统一启动页宽度、标题换行、工作台样式和交互细节。
+    - 修复按钮悬停闪烁，补齐输入框样式。
+    - 新增系统日志入口并完善运行日志记录。
+    - 整理帮助文档路由，并同步 macOS 标题栏样式。
+- 问题修复
+    - 修复 VTK 触控板交互问题。
+    - 修复标签修改页面关闭崩溃。
+    - 修复主动脉补片设计中的切除块重置、组件分离、边界导出、中心线判定、导管离群点判定和切口方向传播问题。
+    - 中心线候选收集流程改为更稳定、确定的并行实现。
+
+#### Windows 版本
+支持系统：Windows 10 / 11（64位）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 标准安装版 (win64-cuda) | [交大云盘](https://pan.sjtu.edu.cn/web/share/4c9eeea865f8c4c16fd513bff57eb581) ｜ [百度网盘](https://pan.baidu.com/s/1L1AY9VYsoy0hABp1atKniQ?pwd=sjtu) | **sjtu** | `bf110c7a06ae7d2add1f0a1c4b6765a7` |
+| 免安装版 (win64-cuda-Portable) | [交大云盘](https://pan.sjtu.edu.cn/web/share/503b2e53eb59dd133533f364948f16f4) | **sjtu** | `8afd6df58149a0bbf0e9e8dd87362490` |
+
+#### macOS 版本
+支持系统：最低 macOS 14.0（Apple Silicon）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 安装包 (macos-arm64.dmg) | [交大云盘](https://pan.sjtu.edu.cn/web/share/22692510f6ad1ba01e7452753d287def) ｜ [百度网盘](https://pan.baidu.com/s/1rzAZDytgL3iAqcfM3mkLrg?pwd=sjtu) | **sjtu** | `44756eb044727744f4bef0c855b44e58` |
+
+> 说明：当前 macOS DMG 为 ad-hoc 签名，首次运行需在「系统设置 -> 隐私与安全性」中手动放行。
+
 ## v0.2.1
 
 - 平台支持
@@ -10,14 +52,14 @@
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 标准版 (win64-cuda)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/a764db2a090ab21732ec1f2052f51fa5) ｜ [百度网盘](https://pan.baidu.com/s/1s24IPDPu9ihSValoPBZzQA) | **sjtu** | `0376932abd75c18974ad35eeab295efa` |
-| 免安装版 (win64-cuda_Portable) | [交大云盘](https://pan.sjtu.edu.cn/web/share/66b1642dc1d8cb92c9d996e0f6380315) | **sjtu** | `f477d1b5bcd38c4cc844529174c1062c` |
+| 标准版 (win64-cuda)  | 已废弃 | **sjtu** | `0376932abd75c18974ad35eeab295efa` |
+| 免安装版 (win64-cuda_Portable) | 已废弃 | **sjtu** | `f477d1b5bcd38c4cc844529174c1062c` |
 
 #### macOS 版本
 支持系统：最低 macOS 14.0（Apple Silicon）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (arm64.dmg) | [交大云盘](https://pan.sjtu.edu.cn/web/share/7a24dffc62b4a649e7acc96807e0db2d) ｜ [百度网盘](https://pan.baidu.com/s/1S6wFEntl80O1Hoz0XbZGew) | **sjtu** | `4db0cf5d6734dfbbef40ee62e519c4c6` |
+| 安装包 (arm64.dmg) | 已废弃 | **sjtu** | `4db0cf5d6734dfbbef40ee62e519c4c6` |
 
 
 ## v0.2.0
@@ -33,8 +75,8 @@
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/7b6314317a00551a69af7787e43f5930) ｜ [百度网盘](https://pan.baidu.com/s/16baRoilAzd9oZNhSGM5S5A) | **sjtu** | `7f6dceb9b7b6899cceaaebfb452682c9` |
-| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/bff8904826da6e99e30246e0bc76e5ca) | **sjtu** | `2df362414f2d56315add51cea33c45a6` |
+| 安装包 (推荐)  | 已废弃 | **sjtu** | `7f6dceb9b7b6899cceaaebfb452682c9` |
+| 免安装版| 已废弃 | **sjtu** | `2df362414f2d56315add51cea33c45a6` |
 
 
 ## v0.1.4
@@ -46,8 +88,8 @@
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/58c008a3ab02bef988cda2945e8ec041) ｜ [百度网盘](https://pan.baidu.com/s/1JFmi3khKxTC8xjntHPSD2w) | **sjtu** | `1eb5dd2aa35560945440861c9ccbb144` |
-| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/1b174f64e8ed2b832fb7358aae11e1af) | **sjtu** | `6cc7becc95981d80326014d42b8b8d9c` |
+| 安装包 (推荐)  | 已废弃 | **sjtu** | `1eb5dd2aa35560945440861c9ccbb144` |
+| 免安装版| 已废弃 | **sjtu** | `6cc7becc95981d80326014d42b8b8d9c` |
 
 
 ## v0.1.3
@@ -59,8 +101,8 @@
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/83b2ef19db44e852a7665fb23ebfef3d) ｜ [百度网盘](https://pan.baidu.com/s/1PXQEvCYoM_Nvk3hzJEe2hg) | **sjtu** | `5cb5418cd2b2ae19b1d7498bd52abf90` |
-| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/237224cca4d1d0d3a70cb44339e3e669) | **sjtu** | `a983e609606ffc0323f91688cc0e4410` |
+| 安装包 (推荐)  | 已废弃 | **sjtu** | `5cb5418cd2b2ae19b1d7498bd52abf90` |
+| 免安装版| 已废弃 | **sjtu** | `a983e609606ffc0323f91688cc0e4410` |
 
 
 ## v0.1.2
@@ -72,8 +114,8 @@
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/93115abaabad7411528722c511ac6e10) ｜ [百度网盘](https://pan.baidu.com/s/1zO42uE8_mx42xDP88hfNsA) | **sjtu** | `63bfe2dc5f2e80aa20d7547439dede4a` |
-| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/3f57a340d328db5f18c837e70fbd5efa) | **sjtu** | `5a4da6d0a3d05ac5b8723b030a94e3a6` |
+| 安装包 (推荐)  | 已废弃 | **sjtu** | `63bfe2dc5f2e80aa20d7547439dede4a` |
+| 免安装版| 已废弃 | **sjtu** | `5a4da6d0a3d05ac5b8723b030a94e3a6` |
 
 
 ## v0.1.1
@@ -86,8 +128,8 @@
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/8711e8bffec71b16a38157f31a0c7091) ｜ [百度网盘](https://pan.baidu.com/s/1r8kB0OSy7mXAcv-no7p8Dw) | **sjtu** | `dd300ae960b2b77ca81287364acceb89` |
-| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/148130d4a305e424e54c831b8cc63290) | **sjtu** | `516fd97e5f31a5881257191cf24df082` |
+| 安装包 (推荐)  | 已废弃 | **sjtu** | `dd300ae960b2b77ca81287364acceb89` |
+| 免安装版| 已废弃 | **sjtu** | `516fd97e5f31a5881257191cf24df082` |
 
 
 
@@ -101,8 +143,8 @@
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/de553cd2db679a4d1201bcf39a28c288) ｜ [百度网盘](https://pan.baidu.com/s/1W4Tfb4Q68HF_AX43_9Cgww) | **sjtu** | `6fea681461ae528c57a597f9f337eec5` |
-| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/21e0d51a65b961885f6fc8776750264d) | **sjtu** | `14df0a0c0d64e953adf991d1a32ccb4c` |
+| 安装包 (推荐)  | 已废弃 | **sjtu** | `6fea681461ae528c57a597f9f337eec5` |
+| 免安装版| 已废弃 | **sjtu** | `14df0a0c0d64e953adf991d1a32ccb4c` |
 
 
 ## v0.0.11
@@ -119,8 +161,8 @@
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (推荐)  | [交大云盘](https://pan.sjtu.edu.cn/web/share/ece7eac43173432fc2351c8291f7a550) ｜ [百度网盘](https://pan.baidu.com/s/1qdGjCKzXokPzjp2g9Ds62A) | **sjtu** | `dbc9c7afdcf1e6c77f7fac24b31d2583` |
-| 免安装版| [交大云盘](https://pan.sjtu.edu.cn/web/share/0a50356cdb3e4c8e35bb4c12dbe4caa1) | **sjtu** | `fa4e75ff3f8ddfc7038c325a2e0de2dd` |
+| 安装包 (推荐)  | 已废弃 | **sjtu** | `dbc9c7afdcf1e6c77f7fac24b31d2583` |
+| 免安装版| 已废弃 | **sjtu** | `fa4e75ff3f8ddfc7038c325a2e0de2dd` |
 
 
 ## v0.0.10
@@ -146,5 +188,5 @@
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包     | [交大云盘](https://pan.sjtu.edu.cn/web/share/f9cee9eac00504fb24a5c161e57021e9) ｜ [百度网盘](https://pan.baidu.com/s/13Afz7Ao6V3-DvpCWCo7PjQ) | **sjtu** | `078868be6dd58967e050dbbb3f6e6846` |
-| 免安装版   | [交大云盘](https://pan.sjtu.edu.cn/web/share/3b5148c21cfaff3e017410373091265b)  | **sjtu** | `510a8a1a56fe95adc37f333e40f04d87` |
+| 安装包     | 已废弃 | **sjtu** | `078868be6dd58967e050dbbb3f6e6846` |
+| 免安装版   | 已废弃 | **sjtu** | `510a8a1a56fe95adc37f333e40f04d87` |

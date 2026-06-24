@@ -53,24 +53,23 @@ Recommended minimum: RTX 5060 8G
 - Please double-click the .exe file to install.
 - It is recommended to install on an SSD for better performance.
 - The first startup and inference may take longer, please be patient.
-- The installation provides a 14-day trial period by default. For academic use, you can contact us for free activation and extended authorization.
 
 ## Software Download
-### Latest Version v0.2.1
+### Latest Version v0.3.0
 #### Windows Version
 Supported systems: Windows 10 / 11 (64-bit)
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Standard Package (win64-cuda) | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/a764db2a090ab21732ec1f2052f51fa5) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/1s24IPDPu9ihSValoPBZzQA) | **sjtu** | `0376932abd75c18974ad35eeab295efa` |
-| Portable Version (win64-cuda_Portable) | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/66b1642dc1d8cb92c9d996e0f6380315) | **sjtu** | `f477d1b5bcd38c4cc844529174c1062c` |
+| Standard Installer (win64-cuda) | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/4c9eeea865f8c4c16fd513bff57eb581) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1L1AY9VYsoy0hABp1atKniQ?pwd=sjtu) | **sjtu** | `bf110c7a06ae7d2add1f0a1c4b6765a7` |
+| Portable Package (win64-cuda-Portable) | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/503b2e53eb59dd133533f364948f16f4) | **sjtu** | `8afd6df58149a0bbf0e9e8dd87362490` |
 
 #### macOS Version
 Supported systems: minimum macOS 14.0 (Apple Silicon)
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Installer (arm64.dmg) | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/7a24dffc62b4a649e7acc96807e0db2d) ｜ [Baidu Cloud Disk](https://pan.baidu.com/s/1S6wFEntl80O1Hoz0XbZGew) | **sjtu** | `4db0cf5d6734dfbbef40ee62e519c4c6` |
+| DMG Installer (macos-arm64.dmg) | [SJTU Cloud Disk](https://pan.sjtu.edu.cn/web/share/22692510f6ad1ba01e7452753d287def) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1rzAZDytgL3iAqcfM3mkLrg?pwd=sjtu) | **sjtu** | `44756eb044727744f4bef0c855b44e58` |
 
-> Note: The current macOS dmg uses ad-hoc signing (no certificate signature). First launch will be blocked by the system, and you need to manually allow it in "System Settings -> Privacy & Security -> Security".
+> Note: The current macOS DMG uses ad-hoc signing. On first launch, allow it in System Settings -> Privacy & Security.
 
 [Release History](release_history.md)
 
@@ -86,18 +85,13 @@ When software installation fails, please verify the integrity of the downloaded 
    - Enter the command: `md5 /file_path/file_name`;  
    - Example: `md5 ~/Downloads/software-installer.dmg`.
 
-## Software Activation
-- Academic Use: Please contact us to get a free activation code.
+## License File Authorization
+- **Free license available for academic use.**
 
-### Activation Instructions
-- Within the software's valid period, go to 【Settings】-【General】-【License Request】
-- On the expiration page, click 【Apply for License】
-### Activation Methods:  
-1. User locally generates a request code, then sends it to us
-2. We generate an activation key and send it to the user
-3. The user needs to enter the activation code within 7 days to activate
-
-<img src="images/auth.png" alt="图片描述" width="300" height="150">
+### Authorization Instructions
+1. After opening the app, go to Settings - General - License Request to export a `.aimsreq` license request file. On the unlicensed page, click `Apply for License`.
+2. Send the `.aimsreq` file to cqsunxiao@sjtu.edu.cn and describe your academic use case.
+3. After receiving the `.aimslic` signed license, import it in the app to complete machine binding and authorization.
 
 ## Contact Us
 - Email: cqsunxiao@sjtu.edu.cn
