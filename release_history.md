@@ -1,3 +1,37 @@
+## v0.3.1
+
+修复主动脉补片设计问题，完善补片项目导入导出与展开诊断，并兼容旧版字符串授权。
+
+- 问题修复
+    - 修复 Linear01 常值输入归一化问题。
+    - 优化补片网格形变修正流程。
+    - 补片切除后可保留后续计算结果。
+    - 完善 AoPatch 展开诊断与稳健性。
+- 功能完善
+    - 完善 AoPatch 项目导入导出与工作流。
+    - 新增 CoA Mask2Patch 推理任务。
+- 体验优化
+    - 设置面板高度自适应。
+    - 优化模块按钮并修正 macOS 标题栏背景。
+    - 调整应用初始化与日志目录。
+- 兼容性
+    - 新增旧版字符串授权支持。
+
+#### Windows 版本
+支持系统：Windows 10 / 11（64位）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 标准安装版 (win64-cuda) | [交大云盘](https://pan.sjtu.edu.cn/web/share/d6a40761e0d308ee24bdc46d743d3abc) ｜ [百度网盘](https://pan.baidu.com/s/1spcwcEoaqnbgIzpxZD_6Rw?pwd=sjtu) | **sjtu** | `63da0b9a6c3e7f547bfce90a7dcb8cd1` |
+| 免安装版 (win64-cuda-Portable) | [交大云盘](https://pan.sjtu.edu.cn/web/share/a4d7a2f441b5b2db4ff7cf7504c1281b) | **sjtu** | `6697e866a2e5dfb898e2ed83dba861cb` |
+
+#### macOS 版本
+支持系统：最低 macOS 14.0（Apple Silicon）
+| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- |
+| 安装包 (macos-arm64.dmg) | [交大云盘](https://pan.sjtu.edu.cn/web/share/8eec5f6624d26aeaf7af6f65d8f39fdb) ｜ [百度网盘](https://pan.baidu.com/s/1BedEDXrEhkE2tg9umJTBiQ?pwd=sjtu) | **sjtu** | `7050886a5b3c163b7e5560450b17d02e` |
+
+> 说明：当前 macOS DMG 为 ad-hoc 签名，首次运行需在「系统设置 -> 隐私与安全性」中手动放行。
+
 ## v0.3.0
 
 新增主动脉补片设计 V2，重构离线授权与模型加密授权。

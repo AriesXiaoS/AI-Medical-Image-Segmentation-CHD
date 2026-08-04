@@ -22,7 +22,7 @@ AI Medical Image Segmentation CHD is a desktop workflow for pediatric CHD image 
 
 | Current version | Platforms | Maintainer | License flow |
 | --- | --- | --- | --- |
-| `v0.3.0` | Windows 10 / 11, macOS Apple Silicon | SJTU EIEE Lab426 | License request file + signed license |
+| `v0.3.1` | Windows 10 / 11, macOS Apple Silicon | SJTU EIEE Lab426 | License request file + signed license |
 
 ![AI Medical Image Segmentation CHD main interface](images/HeartDisplay.png)
 
@@ -55,8 +55,8 @@ Supported systems: Windows 10 / 11 (64-bit)
 
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Standard Installer (`win64-cuda`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/4c9eeea865f8c4c16fd513bff57eb581) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1L1AY9VYsoy0hABp1atKniQ?pwd=sjtu) | **sjtu** | `bf110c7a06ae7d2add1f0a1c4b6765a7` |
-| Portable Package (`win64-cuda-Portable`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/503b2e53eb59dd133533f364948f16f4) | **sjtu** | `8afd6df58149a0bbf0e9e8dd87362490` |
+| Standard Installer (`win64-cuda`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/d6a40761e0d308ee24bdc46d743d3abc) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1spcwcEoaqnbgIzpxZD_6Rw?pwd=sjtu) | **sjtu** | `63da0b9a6c3e7f547bfce90a7dcb8cd1` |
+| Portable Package (`win64-cuda-Portable`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/a4d7a2f441b5b2db4ff7cf7504c1281b) | **sjtu** | `6697e866a2e5dfb898e2ed83dba861cb` |
 
 ### macOS Version
 
@@ -64,7 +64,7 @@ Supported systems: macOS 14.0 or newer (Apple Silicon)
 
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| DMG Installer (`macos-arm64.dmg`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/22692510f6ad1ba01e7452753d287def) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1rzAZDytgL3iAqcfM3mkLrg?pwd=sjtu) | **sjtu** | `44756eb044727744f4bef0c855b44e58` |
+| DMG Installer (`macos-arm64.dmg`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/8eec5f6624d26aeaf7af6f65d8f39fdb) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1BedEDXrEhkE2tg9umJTBiQ?pwd=sjtu) | **sjtu** | `7050886a5b3c163b7e5560450b17d02e` |
 
 > Note: The current macOS DMG uses ad-hoc signing. On first launch, allow it in System Settings -> Privacy & Security.
 
