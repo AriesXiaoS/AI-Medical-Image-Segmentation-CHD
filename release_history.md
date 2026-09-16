@@ -21,14 +21,14 @@
 支持系统：Windows 10 / 11（64位）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 标准安装版 (win64-cuda) | [交大云盘](https://pan.sjtu.edu.cn/web/share/d6a40761e0d308ee24bdc46d743d3abc) ｜ [百度网盘](https://pan.baidu.com/s/1spcwcEoaqnbgIzpxZD_6Rw?pwd=sjtu) | **sjtu** | `63da0b9a6c3e7f547bfce90a7dcb8cd1` |
+| 标准安装版 (win64-cuda) | [交大云盘](https://pan.sjtu.edu.cn/web/share/d6a40761e0d308ee24bdc46d743d3abc) ｜ [百度网盘](https://pan.baidu.com/s/1spcwcEoaqnbgIzpxZD_6Rw?pwd=sjtu) ｜ [谷歌云盘](https://drive.google.com/file/d/12mcWD5ZLQj3hfBv8Q-lyY0yNAtjhBfa9/view?usp=sharing) | **sjtu** | `63da0b9a6c3e7f547bfce90a7dcb8cd1` |
 | 免安装版 (win64-cuda-Portable) | [交大云盘](https://pan.sjtu.edu.cn/web/share/a4d7a2f441b5b2db4ff7cf7504c1281b) | **sjtu** | `6697e866a2e5dfb898e2ed83dba861cb` |
 
 #### macOS 版本
 支持系统：最低 macOS 14.0（Apple Silicon）
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (macos-arm64.dmg) | [交大云盘](https://pan.sjtu.edu.cn/web/share/8eec5f6624d26aeaf7af6f65d8f39fdb) ｜ [百度网盘](https://pan.baidu.com/s/1BedEDXrEhkE2tg9umJTBiQ?pwd=sjtu) | **sjtu** | `7050886a5b3c163b7e5560450b17d02e` |
+| 安装包 (macos-arm64.dmg) | [交大云盘](https://pan.sjtu.edu.cn/web/share/8eec5f6624d26aeaf7af6f65d8f39fdb) ｜ [百度网盘](https://pan.baidu.com/s/1BedEDXrEhkE2tg9umJTBiQ?pwd=sjtu) ｜ [谷歌云盘](https://drive.google.com/file/d/1KJDtqjrPEOfODxxmVq9zjeMCb3Lbe8h2/view?usp=sharing) | **sjtu** | `7050886a5b3c163b7e5560450b17d02e` |
 
 > 说明：当前 macOS DMG 为 ad-hoc 签名，首次运行需在「系统设置 -> 隐私与安全性」中手动放行。
 

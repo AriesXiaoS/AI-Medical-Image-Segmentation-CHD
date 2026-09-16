@@ -55,7 +55,7 @@ Supported systems: Windows 10 / 11 (64-bit)
 
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Standard Installer (`win64-cuda`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/d6a40761e0d308ee24bdc46d743d3abc) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1spcwcEoaqnbgIzpxZD_6Rw?pwd=sjtu) | **sjtu** | `63da0b9a6c3e7f547bfce90a7dcb8cd1` |
+| Standard Installer (`win64-cuda`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/d6a40761e0d308ee24bdc46d743d3abc) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1spcwcEoaqnbgIzpxZD_6Rw?pwd=sjtu) ｜ [Google Drive](https://drive.google.com/file/d/12mcWD5ZLQj3hfBv8Q-lyY0yNAtjhBfa9/view?usp=sharing) | **sjtu** | `63da0b9a6c3e7f547bfce90a7dcb8cd1` |
 | Portable Package (`win64-cuda-Portable`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/a4d7a2f441b5b2db4ff7cf7504c1281b) | **sjtu** | `6697e866a2e5dfb898e2ed83dba861cb` |
 
 ### macOS Version
@@ -64,7 +64,7 @@ Supported systems: macOS 14.0 or newer (Apple Silicon)
 
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| DMG Installer (`macos-arm64.dmg`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/8eec5f6624d26aeaf7af6f65d8f39fdb) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1BedEDXrEhkE2tg9umJTBiQ?pwd=sjtu) | **sjtu** | `7050886a5b3c163b7e5560450b17d02e` |
+| DMG Installer (`macos-arm64.dmg`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/8eec5f6624d26aeaf7af6f65d8f39fdb) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1BedEDXrEhkE2tg9umJTBiQ?pwd=sjtu) ｜ [Google Drive](https://drive.google.com/file/d/1KJDtqjrPEOfODxxmVq9zjeMCb3Lbe8h2/view?usp=sharing) | **sjtu** | `7050886a5b3c163b7e5560450b17d02e` |
 
 > Note: The current macOS DMG uses ad-hoc signing. On first launch, allow it in System Settings -> Privacy & Security.
 
