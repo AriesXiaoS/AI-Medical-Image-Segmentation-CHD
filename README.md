@@ -13,7 +13,8 @@
 ---
 
 > **重要提示**  
-> 当前我们的软件底层经过了重构升级，之前的软件版本不再继续使用，老用户需要重新下载安装并重新申请软件许可。  
+> 持有新版 CHD 模块许可证的设备可直接安装更新。旧版按模型签发的文件许可证需重新申请。
+>
 > 当前软件已经不支持首次安装 14 天免费试用；学术用途可以免费联系我们申请激活授权。
 
 ## 产品概览
@@ -22,7 +23,7 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 | 当前版本 | 支持平台 | 维护单位 | 授权方式 |
 | --- | --- | --- | --- |
-| `v0.3.1` | Windows 10 / 11, macOS Apple Silicon | SJTU EIEE Lab426 | 许可证申请文件 + 签名许可证 |
+| `v0.5.6` | Windows 10 / 11（64 位）、macOS 15.0 或更高版本（Apple Silicon） | SJTU EIEE Lab426 | 许可证申请文件 + CHD 模块签名许可证 |
 
 ![AI Medical Image Segmentation CHD 主界面](images/HeartDisplay.png)
 
@@ -30,12 +31,12 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 | 能力 | 说明 |
 | --- | --- |
-| AI 自动分割 | 心脏定位、综合 CHD 分割、TAPVC、ToF、CoA 等专病模型流程。 |
+| AI 自动分割 | 自动定位心脏并分割七类 CHD 心脏和大血管结构。 |
 | 三维重建展示 | 多标签三维网格展示、旋转动画、截图和视频录制辅助汇报。 |
 | 标签修改 | 支持画笔修改、单标签整理、连通域选择和基于测地距离的自动填充。 |
 | TAPVC 辅助分析 | 支持 TAPVC-PPVO 风险分层、面积周长计算和数据导出。 |
 | ToF / Ao 模块 | 支持介入肺动脉瓣膜评估辅助、主动脉缩窄分析展示。 |
-| 主动脉补片设计 | 包含主动脉补片设计模块，辅助复杂结构的三维处理。 |
+| 主动脉补片设计 | 支持正常主动脉预测与手动雕刻、血管形变吻合、自动续切、血管展开和二维补片纸样导出。 |
 
 ## 演示视频
 
@@ -46,6 +47,8 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 ## 下载最新版
 
+[查看 v0.5.6 更新说明](release_history.md)
+
 > 下载前请先确认电脑配置。AI 推理对显存、内存、系统版本和驱动环境有要求。  
 > 所有下载包提取码均为 **sjtu**。
 
@@ -55,16 +58,15 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 标准安装版 (`win64-cuda`) | [交大云盘](https://pan.sjtu.edu.cn/web/share/d6a40761e0d308ee24bdc46d743d3abc) ｜ [百度网盘](https://pan.baidu.com/s/1spcwcEoaqnbgIzpxZD_6Rw?pwd=sjtu) ｜ [谷歌云盘](https://drive.google.com/file/d/12mcWD5ZLQj3hfBv8Q-lyY0yNAtjhBfa9/view?usp=sharing) | **sjtu** | `63da0b9a6c3e7f547bfce90a7dcb8cd1` |
-| 免安装版 (`win64-cuda-Portable`) | [交大云盘](https://pan.sjtu.edu.cn/web/share/a4d7a2f441b5b2db4ff7cf7504c1281b) | **sjtu** | `6697e866a2e5dfb898e2ed83dba861cb` |
+| 标准安装版 (`win64-cuda.zip`) | [百度网盘](https://pan.baidu.com/s/1uq5-M17Qs9fwG6Gwi4E77g?pwd=sjtu) | **sjtu** | `b9bba35a7f3aa8c56b8c219ae3fc43b8` |
 
 ### macOS 版本
 
-支持系统：最低 macOS 14.0（Apple Silicon）
+支持 macOS 15.0 或更高版本（Apple Silicon）。
 
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (`macos-arm64.dmg`) | [交大云盘](https://pan.sjtu.edu.cn/web/share/8eec5f6624d26aeaf7af6f65d8f39fdb) ｜ [百度网盘](https://pan.baidu.com/s/1BedEDXrEhkE2tg9umJTBiQ?pwd=sjtu) ｜ [谷歌云盘](https://drive.google.com/file/d/1KJDtqjrPEOfODxxmVq9zjeMCb3Lbe8h2/view?usp=sharing) | **sjtu** | `7050886a5b3c163b7e5560450b17d02e` |
+| 安装包 (`macos-arm64.dmg`) | [百度网盘](https://pan.baidu.com/s/1rAZnsCl0v4F--8TOi5G54g?pwd=sjtu) | **sjtu** | `a2b0d87e357620540f2d94173c9d5386` |
 
 > 说明：当前 macOS DMG 为 ad-hoc 签名，首次运行需在「系统设置 -> 隐私与安全性」中手动放行。
 
@@ -80,9 +82,9 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 ## 安装与首次使用
 
 1. Windows + NVIDIA 显卡用户请先安装最新 [NVIDIA 驱动](https://www.nvidia.cn/geforce/drivers/)。
-2. 双击安装包完成安装，建议安装在 SSD 以获得更好的加载性能。
+2. Windows 用户解压 ZIP 后运行其中的 `.exe` 安装程序。macOS 用户打开 DMG 并将应用拖入「应用程序」。建议安装在 SSD 以获得更好的加载性能。
 3. 打开软件后选择医学图像数据，进入图像分割工作流。
-4. 先运行心脏定位，再选择 CHD / TAPVC / ToF / CoA 等模型进行分割或分析。
+4. 先运行心脏定位，再进行 CHD 七类分割。完成分割和三维重建后，可按需进入相应的专病分析模块。
 
 > 首次启动和首次推理可能需要更长时间，请耐心等待模型加载完成。
 
@@ -92,15 +94,14 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 | 系统 | 软件运行 | AI 推理 |
 | --- | --- | --- |
-| Windows 10 / 11 | 内存 8GB 以上，建议 16GB | 建议独立 NVIDIA 显卡 |
-| macOS Apple Silicon | 最低支持 macOS 14.0 | 支持 Apple Silicon |
+| Windows 10 / 11 | 内存 8GB 以上，建议 16GB | 需要 NVIDIA GeForce RTX 20 系列或更新系列显卡 |
+| macOS Apple Silicon | 最低支持 macOS 15.0 | 支持 Apple Silicon |
 
 ### NVIDIA 显卡建议
 
 - 安装最新 NVIDIA 驱动后再运行 Windows CUDA 版本。
 - 显存不足会显著影响模型加载与推理体验。
-- 建议至少 8GB 显存；GTX 1060 6G 可勉强运行，推荐 RTX 5060 8G 起步。
-- CPU 也可运行，但计算时间通常更长且受内存性能影响。
+- 建议至少 8GB 显存，推荐 RTX 5060 8GB 或更高配置。
 
 ### 显卡算力参考
 
@@ -115,7 +116,6 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 | RTX 4060 | 15.11 | 18.3% | |
 | RTX 3060 | 14.22 | 17.2% | |
 | RTX 2060 | 7.18 | 8.7% | |
-| GTX 1060 | 4.3 | 5.3% | |
 
 ### 计算时间参考
 
@@ -127,7 +127,7 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 | CPU: 5600X | 142s | 78.9x | 低端 CPU（一般单位平均水平） |
 | M2（8+10） | 149s | 82.8x | 苹果 M 芯片 |
 | M4（10+10） | 70s | 38.9x | 苹果 M 芯片 |
-| M5 Pro（18+20） | 30s | 16.7x | 苹果 M 芯片 |
+| M5 Pro（18+20） | 12s | 6.7x | 苹果 M 芯片 |
 
 <small>注：CPU 计算时间还会受到内存性能影响，仅供参考。</small>
 

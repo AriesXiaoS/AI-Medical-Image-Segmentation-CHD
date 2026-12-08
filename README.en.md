@@ -13,7 +13,8 @@
 ---
 
 > **Important notice**  
-> The underlying software has been refactored and upgraded. Previous software versions are no longer maintained or recommended for use. Existing users need to download and install the latest version again, then submit a new software license request.  
+> Devices with a current CHD module license can install this update directly. Users with an older per-model license file need to request a new license.
+>
 > The current software no longer provides a 14-day free trial on first installation. Academic users can contact us for free license activation/authorization.
 
 ## Product Overview
@@ -22,7 +23,7 @@ AI Medical Image Segmentation CHD is a desktop workflow for pediatric CHD image 
 
 | Current version | Platforms | Maintainer | License flow |
 | --- | --- | --- | --- |
-| `v0.3.1` | Windows 10 / 11, macOS Apple Silicon | SJTU EIEE Lab426 | License request file + signed license |
+| `v0.5.6` | Windows 10 / 11 (64-bit), macOS 15.0 or newer (Apple Silicon) | SJTU EIEE Lab426 | License request file + signed CHD module license |
 
 ![AI Medical Image Segmentation CHD main interface](images/HeartDisplay.png)
 
@@ -30,12 +31,12 @@ AI Medical Image Segmentation CHD is a desktop workflow for pediatric CHD image 
 
 | Capability | Description |
 | --- | --- |
-| AI segmentation | Heart localization plus CHD, TAPVC, ToF, CoA, and related disease-specific workflows. |
+| AI segmentation | Automatic heart localization and segmentation of seven cardiac and great-vessel structures for CHD. |
 | 3D reconstruction | Multi-label 3D mesh display with rotation animation, screenshots, and video recording for reporting. |
 | Label editing | Brush editing, single-label cleanup, connected-component selection, and geodesic-distance auto fill. |
 | TAPVC analysis | TAPVC-PPVO risk stratification, area/perimeter calculation, and data export. |
 | ToF / Ao modules | Support for pulmonary valve intervention assessment and aortic coarctation analysis. |
-| Aortic patch design | Includes an aortic patch design module for complex 3D structural processing. |
+| Aortic patch design | Normal aorta prediction and manual sculpting, deformable vessel matching, automatic cut extension, vessel unfolding, and 2D patch template export. |
 
 ## Demo Videos
 
@@ -46,6 +47,8 @@ AI Medical Image Segmentation CHD is a desktop workflow for pediatric CHD image 
 
 ## Download The Latest Version
 
+[View the v0.5.6 release notes (Chinese)](release_history.md)
+
 > Please check your hardware before downloading. AI inference depends on VRAM, memory, OS version, and drivers.  
 > The extraction code for all packages is **sjtu**.
 
@@ -55,16 +58,15 @@ Supported systems: Windows 10 / 11 (64-bit)
 
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Standard Installer (`win64-cuda`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/d6a40761e0d308ee24bdc46d743d3abc) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1spcwcEoaqnbgIzpxZD_6Rw?pwd=sjtu) ｜ [Google Drive](https://drive.google.com/file/d/12mcWD5ZLQj3hfBv8Q-lyY0yNAtjhBfa9/view?usp=sharing) | **sjtu** | `63da0b9a6c3e7f547bfce90a7dcb8cd1` |
-| Portable Package (`win64-cuda-Portable`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/a4d7a2f441b5b2db4ff7cf7504c1281b) | **sjtu** | `6697e866a2e5dfb898e2ed83dba861cb` |
+| Standard Installer (`win64-cuda.zip`) | [Baidu Netdisk](https://pan.baidu.com/s/1uq5-M17Qs9fwG6Gwi4E77g?pwd=sjtu) | **sjtu** | `b9bba35a7f3aa8c56b8c219ae3fc43b8` |
 
 ### macOS Version
 
-Supported systems: macOS 14.0 or newer (Apple Silicon)
+Supports macOS 15.0 or newer (Apple Silicon).
 
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| DMG Installer (`macos-arm64.dmg`) | [SJTU Drive](https://pan.sjtu.edu.cn/web/share/8eec5f6624d26aeaf7af6f65d8f39fdb) ｜ [Baidu Netdisk](https://pan.baidu.com/s/1BedEDXrEhkE2tg9umJTBiQ?pwd=sjtu) ｜ [Google Drive](https://drive.google.com/file/d/1KJDtqjrPEOfODxxmVq9zjeMCb3Lbe8h2/view?usp=sharing) | **sjtu** | `7050886a5b3c163b7e5560450b17d02e` |
+| DMG Installer (`macos-arm64.dmg`) | [Baidu Netdisk](https://pan.baidu.com/s/1rAZnsCl0v4F--8TOi5G54g?pwd=sjtu) | **sjtu** | `a2b0d87e357620540f2d94173c9d5386` |
 
 > Note: The current macOS DMG uses ad-hoc signing. On first launch, allow it in System Settings -> Privacy & Security.
 
@@ -80,9 +82,9 @@ If installation fails or the app behaves unexpectedly on first launch, verify th
 ## Install And Start
 
 1. Windows users with NVIDIA GPUs should install the latest [NVIDIA driver](https://www.nvidia.cn/geforce/drivers/) first.
-2. Run the installer. Installing on an SSD is recommended for better loading performance.
+2. On Windows, extract the ZIP and run the included `.exe` installer. On macOS, open the DMG and drag the app to Applications. Installing on an SSD can improve loading times.
 3. Open the app, select medical image data, and enter the segmentation workflow.
-4. Run heart localization first, then choose CHD / TAPVC / ToF / CoA or related models for segmentation and analysis.
+4. Run heart localization, then run the seven-class CHD segmentation. After segmentation and 3D reconstruction, open the relevant disease-specific analysis module as needed.
 
 > First launch and first inference may take longer while models initialize. Please wait until model loading is complete.
 
@@ -92,15 +94,14 @@ If installation fails or the app behaves unexpectedly on first launch, verify th
 
 | System | Runtime | AI Inference |
 | --- | --- | --- |
-| Windows 10 / 11 | 8GB RAM or more, 16GB recommended | Dedicated NVIDIA GPU recommended |
-| macOS Apple Silicon | macOS 14.0 or newer | Apple Silicon supported |
+| Windows 10 / 11 | 8GB RAM or more, 16GB recommended | NVIDIA GeForce RTX 20 Series or newer GPU required |
+| macOS Apple Silicon | macOS 15.0 or newer | Apple Silicon supported |
 
 ### NVIDIA GPU Guidance
 
 - Install the latest NVIDIA driver before running the Windows CUDA build.
 - Insufficient VRAM can noticeably affect model loading and inference experience.
-- At least 8GB VRAM is recommended. GTX 1060 6G can barely run; RTX 5060 8G or better is recommended.
-- CPU inference is available, but usually takes longer and is sensitive to memory performance.
+- At least 8GB of VRAM is recommended, with an RTX 5060 8GB or better.
 
 ### Graphics Card Performance Reference
 
@@ -115,7 +116,6 @@ If installation fails or the app behaves unexpectedly on first launch, verify th
 | RTX 4060 | 15.11 | 18.3% | |
 | RTX 3060 | 14.22 | 17.2% | |
 | RTX 2060 | 7.18 | 8.7% | |
-| GTX 1060 | 4.3 | 5.3% | |
 
 ### Inference Time Reference
 
@@ -127,7 +127,7 @@ If installation fails or the app behaves unexpectedly on first launch, verify th
 | CPU: 5600X | 142s | 78.9x | Low-end CPU, typical for many workstations |
 | M2 (8+10) | 149s | 82.8x | Apple Silicon |
 | M4 (10+10) | 70s | 38.9x | Apple Silicon |
-| M5 Pro (18+20) | 30s | 16.7x | Apple Silicon |
+| M5 Pro (18+20) | 12s | 6.7x | Apple Silicon |
 
 <small>Note: CPU inference time is also affected by memory performance and is for reference only.</small>
 
