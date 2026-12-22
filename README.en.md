@@ -23,7 +23,7 @@ AI Medical Image Segmentation CHD is a desktop workflow for pediatric CHD image 
 
 | Current version | Platforms | Maintainer | License flow |
 | --- | --- | --- | --- |
-| `v0.5.6` | Windows 10 / 11 (64-bit), macOS 15.0 or newer (Apple Silicon) | SJTU EIEE Lab426 | License request file + signed CHD module license |
+| `v0.5.12` | Windows 10 / 11 (64-bit), macOS 15.0 or newer (Apple Silicon) | SJTU EIEE Lab426 | License request file + signed CHD module license |
 
 ![AI Medical Image Segmentation CHD main interface](images/HeartDisplay.png)
 
@@ -31,10 +31,10 @@ AI Medical Image Segmentation CHD is a desktop workflow for pediatric CHD image 
 
 | Capability | Description |
 | --- | --- |
-| AI segmentation | Automatic heart localization and segmentation of seven cardiac and great-vessel structures for CHD. |
-| 3D reconstruction | Multi-label 3D mesh display with rotation animation, screenshots, and video recording for reporting. |
+| AI segmentation | Automatic heart localization. CHD segmentation identifies the four heart chambers, myocardium, aorta, and pulmonary artery. TAPVC segmentation also labels the pulmonary veins as an eighth structure. |
+| 3D reconstruction | Consistent label colors across 2D slices and 3D meshes, adjustable mesh opacity, rotation animations, screenshots, and video recording. |
 | Label editing | Brush editing, single-label cleanup, connected-component selection, and geodesic-distance auto fill. |
-| TAPVC analysis | TAPVC-PPVO risk stratification, area/perimeter calculation, and data export. |
+| TAPVC analysis | Risk stratification and prediction for postoperative pulmonary venous obstruction (PPVO) in supracardiac TAPVC, plus area and perimeter measurements and data export. |
 | ToF / Ao modules | Support for pulmonary valve intervention assessment and aortic coarctation analysis. |
 | Aortic patch design | Normal aorta prediction and manual sculpting, deformable vessel matching, automatic cut extension, vessel unfolding, and 2D patch template export. |
 
@@ -47,7 +47,7 @@ AI Medical Image Segmentation CHD is a desktop workflow for pediatric CHD image 
 
 ## Download The Latest Version
 
-[View the v0.5.6 release notes (Chinese)](release_history.md)
+[View the v0.5.12 release notes (Chinese)](release_history.md)
 
 > Please check your hardware before downloading. AI inference depends on VRAM, memory, OS version, and drivers.  
 > The extraction code for all packages is **sjtu**.
@@ -58,7 +58,7 @@ Supported systems: Windows 10 / 11 (64-bit)
 
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Standard Installer (`win64-cuda.zip`) | [Baidu Netdisk](https://pan.baidu.com/s/1uq5-M17Qs9fwG6Gwi4E77g?pwd=sjtu) | **sjtu** | `b9bba35a7f3aa8c56b8c219ae3fc43b8` |
+| Standard Installer (`win64-cuda.zip`) | [Baidu Netdisk](https://pan.baidu.com/s/17ufkPmtT2sz7_WUCfftMDw?pwd=sjtu) | **sjtu** | `a400cdef4947bea19f07caf5ed03e286` |
 
 ### macOS Version
 
@@ -66,9 +66,9 @@ Supports macOS 15.0 or newer (Apple Silicon).
 
 | Version Type | Download Link | Extraction Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| DMG Installer (`macos-arm64.dmg`) | [Baidu Netdisk](https://pan.baidu.com/s/1rAZnsCl0v4F--8TOi5G54g?pwd=sjtu) | **sjtu** | `a2b0d87e357620540f2d94173c9d5386` |
+| DMG Installer (`macos-arm64.dmg`) | [Baidu Netdisk](https://pan.baidu.com/s/1_ckwxb6xGxcHZaQes6ZL1Q?pwd=sjtu) | **sjtu** | `44e09d10718ac8296a35435619e811d6` |
 
-> Note: The current macOS DMG uses ad-hoc signing. On first launch, allow it in System Settings -> Privacy & Security.
+> The macOS DMG uses ad-hoc signing. On first launch, allow the app in System Settings → Privacy & Security. After an upgrade, macOS may ask you to grant privacy permissions again.
 
 ### Verify File Integrity
 
@@ -82,9 +82,10 @@ If installation fails or the app behaves unexpectedly on first launch, verify th
 ## Install And Start
 
 1. Windows users with NVIDIA GPUs should install the latest [NVIDIA driver](https://www.nvidia.cn/geforce/drivers/) first.
-2. On Windows, extract the ZIP and run the included `.exe` installer. On macOS, open the DMG and drag the app to Applications. Installing on an SSD can improve loading times.
+2. On Windows, extract the ZIP and run the `.exe` installer in the folder named after the archive. On macOS, open the DMG and drag the app to Applications. Installing on an SSD can improve loading times.
 3. Open the app, select medical image data, and enter the segmentation workflow.
-4. Run heart localization, then run the seven-class CHD segmentation. After segmentation and 3D reconstruction, open the relevant disease-specific analysis module as needed.
+4. Run heart localization, then choose a segmentation model. Select “CHD segmentation (7 structures)” for the heart and great vessels or “TAPVC segmentation (8 structures)” to include the pulmonary veins.
+5. After 3D reconstruction, open the relevant disease-specific analysis module as needed.
 
 > First launch and first inference may take longer while models initialize. Please wait until model loading is complete.
 
@@ -121,13 +122,10 @@ If installation fails or the app behaves unexpectedly on first launch, verify th
 
 | Device | Time | Multiplier | Note |
 | --- | --- | --- | --- |
-| RTX 5090 | 1.8s | 1x | Top-tier GPU |
-| RTX 5060 | 30s | 16.7x | Entry-level GPU |
-| CPU: 9800X3D | 62s | 34.4x | Mid-to-high-end CPU |
-| CPU: 5600X | 142s | 78.9x | Low-end CPU, typical for many workstations |
-| M2 (8+10) | 149s | 82.8x | Apple Silicon |
-| M4 (10+10) | 70s | 38.9x | Apple Silicon |
-| M5 Pro (18+20) | 12s | 6.7x | Apple Silicon |
+| RTX 5090 | 5.5s | 1x | Top-tier GPU |
+| CPU: 9800X3D | 62s | 11.3x | Mid-to-high-end CPU |
+| CPU: 5600X | 142s | 25.8x | Low-end CPU, typical for many workstations |
+| M5 Pro (18+20) | 15s | 2.7x | Apple Silicon |
 
 <small>Note: CPU inference time is also affected by memory performance and is for reference only.</small>
 

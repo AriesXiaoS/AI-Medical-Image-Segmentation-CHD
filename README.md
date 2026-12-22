@@ -23,7 +23,7 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 | 当前版本 | 支持平台 | 维护单位 | 授权方式 |
 | --- | --- | --- | --- |
-| `v0.5.6` | Windows 10 / 11（64 位）、macOS 15.0 或更高版本（Apple Silicon） | SJTU EIEE Lab426 | 许可证申请文件 + CHD 模块签名许可证 |
+| `v0.5.12` | Windows 10 / 11（64 位）、macOS 15.0 或更高版本（Apple Silicon） | SJTU EIEE Lab426 | 许可证申请文件 + CHD 模块签名许可证 |
 
 ![AI Medical Image Segmentation CHD 主界面](images/HeartDisplay.png)
 
@@ -31,10 +31,10 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 | 能力 | 说明 |
 | --- | --- |
-| AI 自动分割 | 自动定位心脏并分割七类 CHD 心脏和大血管结构。 |
-| 三维重建展示 | 多标签三维网格展示、旋转动画、截图和视频录制辅助汇报。 |
+| AI 自动分割 | 自动定位心脏。CHD 七类分割可识别四个心腔、心肌、主动脉和肺动脉。TAPVC 八类分割还可单独标出肺静脉。 |
+| 三维重建展示 | 二维切片与三维网格采用一致的标签配色，支持切换网格透明度、旋转动画、截图和视频录制。 |
 | 标签修改 | 支持画笔修改、单标签整理、连通域选择和基于测地距离的自动填充。 |
-| TAPVC 辅助分析 | 支持 TAPVC-PPVO 风险分层、面积周长计算和数据导出。 |
+| TAPVC 辅助分析 | 支持心上型 TAPVC 术后肺静脉梗阻（PPVO）风险分层与风险预测，以及面积和周长测量、数据导出。 |
 | ToF / Ao 模块 | 支持介入肺动脉瓣膜评估辅助、主动脉缩窄分析展示。 |
 | 主动脉补片设计 | 支持正常主动脉预测与手动雕刻、血管形变吻合、自动续切、血管展开和二维补片纸样导出。 |
 
@@ -47,7 +47,7 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 ## 下载最新版
 
-[查看 v0.5.6 更新说明](release_history.md)
+[查看 v0.5.12 更新说明](release_history.md)
 
 > 下载前请先确认电脑配置。AI 推理对显存、内存、系统版本和驱动环境有要求。  
 > 所有下载包提取码均为 **sjtu**。
@@ -58,7 +58,7 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 标准安装版 (`win64-cuda.zip`) | [百度网盘](https://pan.baidu.com/s/1uq5-M17Qs9fwG6Gwi4E77g?pwd=sjtu) | **sjtu** | `b9bba35a7f3aa8c56b8c219ae3fc43b8` |
+| 标准安装版 (`win64-cuda.zip`) | [百度网盘](https://pan.baidu.com/s/17ufkPmtT2sz7_WUCfftMDw?pwd=sjtu) | **sjtu** | `a400cdef4947bea19f07caf5ed03e286` |
 
 ### macOS 版本
 
@@ -66,9 +66,9 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 | 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (`macos-arm64.dmg`) | [百度网盘](https://pan.baidu.com/s/1rAZnsCl0v4F--8TOi5G54g?pwd=sjtu) | **sjtu** | `a2b0d87e357620540f2d94173c9d5386` |
+| 安装包 (`macos-arm64.dmg`) | [百度网盘](https://pan.baidu.com/s/1_ckwxb6xGxcHZaQes6ZL1Q?pwd=sjtu) | **sjtu** | `44e09d10718ac8296a35435619e811d6` |
 
-> 说明：当前 macOS DMG 为 ad-hoc 签名，首次运行需在「系统设置 -> 隐私与安全性」中手动放行。
+> macOS 安装包采用 ad-hoc 签名，首次运行时需在「系统设置 → 隐私与安全性」中手动放行。从旧版升级后，系统可能会再次请求隐私权限。
 
 ### 校验文件完整性
 
@@ -82,9 +82,10 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 ## 安装与首次使用
 
 1. Windows + NVIDIA 显卡用户请先安装最新 [NVIDIA 驱动](https://www.nvidia.cn/geforce/drivers/)。
-2. Windows 用户解压 ZIP 后运行其中的 `.exe` 安装程序。macOS 用户打开 DMG 并将应用拖入「应用程序」。建议安装在 SSD 以获得更好的加载性能。
+2. Windows 用户解压 ZIP 后，在与压缩包同名的文件夹中运行 `.exe` 安装程序。macOS 用户打开 DMG 并将应用拖入「应用程序」。建议安装在 SSD 以获得更好的加载性能。
 3. 打开软件后选择医学图像数据，进入图像分割工作流。
-4. 先运行心脏定位，再进行 CHD 七类分割。完成分割和三维重建后，可按需进入相应的专病分析模块。
+4. 先运行心脏定位，再选择「CHD 七类分割」或「TAPVC 八类分割」。如需同时分割肺静脉，请选择后者。
+5. 完成三维重建后，可按需进入专病分析模块。
 
 > 首次启动和首次推理可能需要更长时间，请耐心等待模型加载完成。
 
@@ -121,13 +122,10 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 | 设备 | 计算时间 | 倍数 | 备注 |
 | --- | --- | --- | --- |
-| RTX 5090 | 1.8s | 1x | 顶级显卡 |
-| RTX 5060 | 30s | 16.7x | 入门显卡 |
-| CPU: 9800X3D | 62s | 34.4x | 中高端 CPU |
-| CPU: 5600X | 142s | 78.9x | 低端 CPU（一般单位平均水平） |
-| M2（8+10） | 149s | 82.8x | 苹果 M 芯片 |
-| M4（10+10） | 70s | 38.9x | 苹果 M 芯片 |
-| M5 Pro（18+20） | 12s | 6.7x | 苹果 M 芯片 |
+| RTX 5090 | 5.5s | 1x | 顶级显卡 |
+| CPU: 9800X3D | 62s | 11.3x | 中高端 CPU |
+| CPU: 5600X | 142s | 25.8x | 低端 CPU（一般单位平均水平） |
+| M5 Pro（18+20） | 15s | 2.7x | 苹果 M 芯片 |
 
 <small>注：CPU 计算时间还会受到内存性能影响，仅供参考。</small>
 

@@ -1,3 +1,21 @@
+## v0.5.12
+
+### 从 v0.5.6 升级的主要变化
+
+- **新增 TAPVC 八类分割**，可一次分割出四个心腔、心肌、主动脉、肺动脉和肺静脉。同时更新了 **CHD 七类分割模型**。
+- **提亮并统一标签配色**，修复部分标签在二维切片与三维网格中颜色不一致的问题。切换 CHD 和 TAPVC 分割结果时，同一结构的默认颜色保持一致。
+
+### 下载
+
+| 平台 | 安装包 | 下载链接 | 提取码 | MD5 校验值 |
+| --- | --- | --- | --- | --- |
+| Windows 10 / 11（64 位，CUDA） | `AI-Medical-Image-Segmentation-CHD-v0.5.12-win64-cuda.zip` | [百度网盘](https://pan.baidu.com/s/17ufkPmtT2sz7_WUCfftMDw?pwd=sjtu) | **sjtu** | `a400cdef4947bea19f07caf5ed03e286` |
+| macOS 15.0 或更高版本（Apple Silicon） | `AI-Medical-Image-Segmentation-CHD-Setup-v0.5.12-macos-arm64.dmg` | [百度网盘](https://pan.baidu.com/s/1_ckwxb6xGxcHZaQes6ZL1Q?pwd=sjtu) | **sjtu** | `44e09d10718ac8296a35435619e811d6` |
+
+Windows 用户解压 ZIP 后，在与压缩包同名的文件夹中运行 `.exe` 安装程序。
+
+macOS 安装包采用 ad-hoc 签名，首次运行时需在「系统设置 → 隐私与安全性」中手动放行。从旧版升级后，系统可能会再次请求隐私权限。
+
 ## v0.5.6
 
 ### 从 v0.3.1 升级的主要变化
