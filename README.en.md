@@ -38,12 +38,14 @@ AI Medical Image Segmentation CHD is a desktop workflow for pediatric CHD image 
 | ToF / Ao modules | Support for pulmonary valve intervention assessment and aortic coarctation analysis. |
 | Aortic patch design | Normal aorta prediction and manual sculpting, deformable vessel matching, automatic cut extension, vessel unfolding, and 2D patch template export. |
 
-## Demo Videos
+## CHD Demo Videos
 
 | Demo | Video Link |
 | --- | --- |
-| Basic usage | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs) |
-| CHD segmentation + TAPVC prognosis | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs?p=2) |
+| Basic operations | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs/?p=1) |
+| TAPVC-PPVO risk prediction | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs/?p=2) |
+| Aortic patch design | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs/?p=3) |
+| Preprocedural measurements for ToF-TPVR | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs/?p=4) |
 
 ## Download The Latest Version
 

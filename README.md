@@ -38,12 +38,14 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 | ToF / Ao 模块 | 支持介入肺动脉瓣膜评估辅助、主动脉缩窄分析展示。 |
 | 主动脉补片设计 | 支持正常主动脉预测与手动雕刻、血管形变吻合、自动续切、血管展开和二维补片纸样导出。 |
 
-## 演示视频
+## CHD 项目演示视频
 
-| 演示 | 视频链接 |
+| 分集 | 视频链接 |
 | --- | --- |
-| 基础使用 | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs) |
-| 先心病分割 + TAPVC 预后 | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs?p=2) |
+| 基础操作 | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs/?p=1) |
+| TAPVC-PPVO 风险预测 | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs/?p=2) |
+| 主动脉补片设计 | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs/?p=3) |
+| ToF-TPVR 术前测量 | [bilibili](https://www.bilibili.com/video/BV1wFu2zGEYs/?p=4) |
 
 ## 下载最新版
 
