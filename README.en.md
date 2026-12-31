@@ -23,7 +23,7 @@ AI Medical Image Segmentation CHD is a desktop workflow for pediatric CHD image 
 
 | Current version | Platforms | Maintainer | License flow |
 | --- | --- | --- | --- |
-| `v0.5.12` | Windows 10 / 11 (64-bit), macOS 15.0 or newer (Apple Silicon) | SJTU EIEE Lab426 | License request file + signed CHD module license |
+| `v0.5.15` | Windows 10 / 11 (64-bit), macOS 15.0 or newer (Apple Silicon) | SJTU EIEE Lab426 | License request file + signed CHD module license |
 
 ![AI Medical Image Segmentation CHD main interface](images/HeartDisplay.png)
 
@@ -49,28 +49,26 @@ AI Medical Image Segmentation CHD is a desktop workflow for pediatric CHD image 
 
 ## Download The Latest Version
 
-[View the v0.5.12 release notes (Chinese)](release_history.md)
+[View the v0.5.15 release notes (Chinese)](release_history.md)
 
 > Please check your hardware before downloading. AI inference depends on VRAM, memory, OS version, and drivers.  
-> The extraction code for all packages is **sjtu**.
+> The Baidu Netdisk extraction code is **sjtu**.
 
 ### Windows Version
 
 Supported systems: Windows 10 / 11 (64-bit)
 
-| Version Type | Download Link | Extraction Code | MD5 Checksum |
+| Version Type | Download Link | Baidu Netdisk Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| Standard Installer (`win64-cuda.zip`) | [Baidu Netdisk](https://pan.baidu.com/s/17ufkPmtT2sz7_WUCfftMDw?pwd=sjtu) | **sjtu** | `a400cdef4947bea19f07caf5ed03e286` |
+| Standard Installer (`win64-cuda.zip`) | [Baidu Netdisk](https://pan.baidu.com/s/1yLu13Ru3Q8xTPBPbDVDNmg?pwd=sjtu) · [Google Drive](https://drive.google.com/file/d/1aFxwVO0-lDBHJBQTCfoKqr0mzNjk03Es/view?usp=sharing) | **sjtu** | `dd00011c146e4688856de917ff706c9e` |
 
 ### macOS Version
 
 Supports macOS 15.0 or newer (Apple Silicon).
 
-| Version Type | Download Link | Extraction Code | MD5 Checksum |
+| Version Type | Download Link | Baidu Netdisk Code | MD5 Checksum |
 | --- | --- | --- | --- |
-| DMG Installer (`macos-arm64.dmg`) | [Baidu Netdisk](https://pan.baidu.com/s/1_ckwxb6xGxcHZaQes6ZL1Q?pwd=sjtu) | **sjtu** | `44e09d10718ac8296a35435619e811d6` |
-
-> The macOS DMG uses ad-hoc signing. On first launch, allow the app in System Settings → Privacy & Security. After an upgrade, macOS may ask you to grant privacy permissions again.
+| DMG Installer (`macos-arm64.dmg`) | [Baidu Netdisk](https://pan.baidu.com/s/18VipFB07kNEWMDnLPaFz-A?pwd=sjtu) · [Google Drive](https://drive.google.com/file/d/1DoXVbYiz19Lne9Zro0H66wLDHEXhorFm/view?usp=sharing) | **sjtu** | `6f7a558563b0badf5e8f16283893475a` |
 
 ### Verify File Integrity
 

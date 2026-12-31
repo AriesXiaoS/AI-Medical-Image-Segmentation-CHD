@@ -1,3 +1,17 @@
+## v0.5.15
+
+### 主要更新
+
+- **主动脉补片设计**。更新正常主动脉生成模型，为后续补片设计提供参考血管形态。
+- **macOS 安装**。安装包已使用 Apple Developer ID 签名并通过 Apple 公证。首次启动无需在「系统设置 → 隐私与安全性」中手动放行。
+
+### 下载
+
+| 平台 | 安装包 | 下载链接 | 百度网盘提取码 | MD5 校验值 |
+| --- | --- | --- | --- | --- |
+| Windows 10 / 11（64 位，CUDA） | `AI-Medical-Image-Segmentation-CHD-v0.5.15-win64-cuda.zip` | [百度网盘](https://pan.baidu.com/s/1yLu13Ru3Q8xTPBPbDVDNmg?pwd=sjtu) · [Google Drive](https://drive.google.com/file/d/1aFxwVO0-lDBHJBQTCfoKqr0mzNjk03Es/view?usp=sharing) | **sjtu** | `dd00011c146e4688856de917ff706c9e` |
+| macOS 15.0 或更高版本（Apple Silicon） | `AI-Medical-Image-Segmentation-CHD-Setup-v0.5.15-macos-arm64.dmg` | [百度网盘](https://pan.baidu.com/s/18VipFB07kNEWMDnLPaFz-A?pwd=sjtu) · [Google Drive](https://drive.google.com/file/d/1DoXVbYiz19Lne9Zro0H66wLDHEXhorFm/view?usp=sharing) | **sjtu** | `6f7a558563b0badf5e8f16283893475a` |
+
 ## v0.5.12
 
 ### 从 v0.5.6 升级的主要变化

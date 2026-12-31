@@ -23,7 +23,7 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 | 当前版本 | 支持平台 | 维护单位 | 授权方式 |
 | --- | --- | --- | --- |
-| `v0.5.12` | Windows 10 / 11（64 位）、macOS 15.0 或更高版本（Apple Silicon） | SJTU EIEE Lab426 | 许可证申请文件 + CHD 模块签名许可证 |
+| `v0.5.15` | Windows 10 / 11（64 位）、macOS 15.0 或更高版本（Apple Silicon） | SJTU EIEE Lab426 | 许可证申请文件 + CHD 模块签名许可证 |
 
 ![AI Medical Image Segmentation CHD 主界面](images/HeartDisplay.png)
 
@@ -49,28 +49,26 @@ AI Medical Image Segmentation CHD 是面向小儿先心病影像分析的桌面�
 
 ## 下载最新版
 
-[查看 v0.5.12 更新说明](release_history.md)
+[查看 v0.5.15 更新说明](release_history.md)
 
 > 下载前请先确认电脑配置。AI 推理对显存、内存、系统版本和驱动环境有要求。  
-> 所有下载包提取码均为 **sjtu**。
+> 百度网盘提取码为 **sjtu**。
 
 ### Windows 版本
 
 支持系统：Windows 10 / 11（64 位）
 
-| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| 版本类型 | 下载链接 | 百度网盘提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 标准安装版 (`win64-cuda.zip`) | [百度网盘](https://pan.baidu.com/s/17ufkPmtT2sz7_WUCfftMDw?pwd=sjtu) | **sjtu** | `a400cdef4947bea19f07caf5ed03e286` |
+| 标准安装版 (`win64-cuda.zip`) | [百度网盘](https://pan.baidu.com/s/1yLu13Ru3Q8xTPBPbDVDNmg?pwd=sjtu) · [Google Drive](https://drive.google.com/file/d/1aFxwVO0-lDBHJBQTCfoKqr0mzNjk03Es/view?usp=sharing) | **sjtu** | `dd00011c146e4688856de917ff706c9e` |
 
 ### macOS 版本
 
 支持 macOS 15.0 或更高版本（Apple Silicon）。
 
-| 版本类型 | 下载链接 | 提取码 | MD5 校验值 |
+| 版本类型 | 下载链接 | 百度网盘提取码 | MD5 校验值 |
 | --- | --- | --- | --- |
-| 安装包 (`macos-arm64.dmg`) | [百度网盘](https://pan.baidu.com/s/1_ckwxb6xGxcHZaQes6ZL1Q?pwd=sjtu) | **sjtu** | `44e09d10718ac8296a35435619e811d6` |
-
-> macOS 安装包采用 ad-hoc 签名，首次运行时需在「系统设置 → 隐私与安全性」中手动放行。从旧版升级后，系统可能会再次请求隐私权限。
+| 安装包 (`macos-arm64.dmg`) | [百度网盘](https://pan.baidu.com/s/18VipFB07kNEWMDnLPaFz-A?pwd=sjtu) · [Google Drive](https://drive.google.com/file/d/1DoXVbYiz19Lne9Zro0H66wLDHEXhorFm/view?usp=sharing) | **sjtu** | `6f7a558563b0badf5e8f16283893475a` |
 
 ### 校验文件完整性
 
